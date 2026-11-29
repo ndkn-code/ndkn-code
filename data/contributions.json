@@ -1,35 +1,7 @@
 {
  "login": "ndkn-code",
- "total": 9804,
+ "total": 10180,
  "days": [
-  {
-   "date": "2025-11-23",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-24",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-25",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-26",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-27",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-28",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-29",
-   "contributionCount": 0
-  },
   {
    "date": "2025-11-30",
    "contributionCount": 0
@@ -1476,15 +1448,19 @@
   },
   {
    "date": "2026-11-26",
-   "contributionCount": 64
+   "contributionCount": 84
   },
   {
    "date": "2026-11-27",
-   "contributionCount": 178
+   "contributionCount": 385
   },
   {
    "date": "2026-11-28",
-   "contributionCount": 52
+   "contributionCount": 169
+  },
+  {
+   "date": "2026-11-29",
+   "contributionCount": 32
   }
  ]
 }
